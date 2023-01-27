@@ -18,7 +18,9 @@ Each rule of the filter requires a few values to be set:
  or ``map``.
  
 Example of the canonical rule:
- ```{"description": "Range", "id": "range_nd", "type": "int", "gene": 8, "start": 0, "length": 32}```
+ ```javascript
+{"description": "Range", "id": "range_nd", "type": "int", "gene": 8, "start": 0, "length": 32}
+```
 
 
 ## Filter algorithm
@@ -30,7 +32,7 @@ On the second step we convert the result from binary to unsigned decimal value (
 The next step is dependant on the ``type`` of the rule. If the type is:
 - ``map``: the result is a key from the ``values`` array of the rule based on the ``decimal_value``. The field in the mapped object has to be of a *string* type.
 Map rule example:
-```
+```javascript
     {"description": "Element", "id": "classical_element", "type": "map", "gene": 0, "start": 10, "length": 2,
         "values": [{"key": "Air", "value": 0}, {"key": "Earth", "value": 1}, {"key": "Water", "value": 2}, {"key": "Fire", "value": 3}]
     },
@@ -39,21 +41,21 @@ Map rule example:
 
 - ``bool``: the result is false if the ``decimal_value`` is 0, otherwise true. The ``length`` of this rule has to be 1, so the possible values for ``decimal_value`` could only be 1 or 0. The field in the mapped object has to be of a *bool* type.
 Bool rule example:
-```
+```javascript
 {"description": "Body Strength", "id": "body_strength", "type": "bool", "gene": 0, "start": 13, "length": 1}
 ```
 
 
 - ``int``: the result is the ``deciam_value`` itself. Make sure to not set the ``length`` higher then 32 or it will lead to an overflow of uint. The field in the mapped object has to be of a *uint* type.
 Int rule exmaple:
-```
+```javascript
     {"description": "Range", "id": "range_nd", "type": "int", "gene": 8, "start": 0, "length": 32},
 ```
 
 
 - ``range``: the result is a key from the ``values`` array based on the ``decimal_value``. The field in the mapped object has to be of a *string* type
 Range rule example: 
-```
+```javascript
     {"description": "Weapon Material", "id": "weapon_material", "type": "range", "gene": 4, "start": 0, "length": 4,
         "values": [
             {"key": "Wood", "value": [0, 7]},
@@ -67,7 +69,7 @@ Range rule example:
 
 - ``Color``: in this case we dont use the ``decimal_value``. We skip the second step and divide the binary representation of the property's value into 3 8bit parts. Each part represents R,G and B channel of the color. ``length`` of the rule has to be at least 24. The field in the mapped object has to be of a *Color* type.
 Color rule example:
-```
+```javascript
 {"description": "Primary Color", "id": "primary_color", "type": "Color", "gene": 2, "start": 0, "length": 24}
 ```
 ## Where to start?
