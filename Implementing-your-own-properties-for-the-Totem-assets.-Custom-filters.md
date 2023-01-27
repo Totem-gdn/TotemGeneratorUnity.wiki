@@ -72,7 +72,7 @@ Color rule example:
 ```javascript
 {"description": "Primary Color", "id": "primary_color", "type": "Color", "gene": 2, "start": 0, "length": 24}
 ```
-## Where to start?
+## Where to start ?
 It might be confusing to create a custom filter from scrath, so that's why it's recomended to take one of the [default filters](https://github.com/Totem-gdn/TotemGeneratorUnity/tree/main/Resources/totem-common-files/filters) and make new rules based on the existing ones.
 
 ## How to use the custom filter ?
