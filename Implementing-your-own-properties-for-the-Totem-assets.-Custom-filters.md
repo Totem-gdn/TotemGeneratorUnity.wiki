@@ -1,5 +1,3 @@
-# How to implement you own properties for the Totem assets ?
-
 ## Overview
 To understand how to create a property we'll have to understand what is the property in the context of a Totem asset, and even what magic beast the Totem asset is in the first place.
 
