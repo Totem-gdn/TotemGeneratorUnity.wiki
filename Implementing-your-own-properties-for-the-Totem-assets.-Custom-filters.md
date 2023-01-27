@@ -10,7 +10,7 @@ In it's core the Totem asset is just a nonsensical set of bits, randomly placed 
 Each rule of the filter requires a few values to be set:
 - ``description`` :  a readable text description of the asset's property. Mostly used in totem-explorer for better readability.
 - ``id``: an id of the property. This is, essentially, the name of the property and the name of the class member to which the value of this property will be mapped.
--``type``: sets the type of the property. Possible values are: `bool, int, map, range, Color`. I'll go into more details about every type later in the post.
+- ``type``: sets the type of the property. Possible values are: `bool, int, map, range, Color`. I'll go into more details about every type later in the post.
 - ``gene``: indicates on which gene of the DNA the property value starts. Gene is a set of 32 bits. So it tells the interpreter for how much N * 32 bits to shift from the start.
 - ``start``: indicates on which bit of the gene the property value begins.
 - ``length``: indicates the length of the value in bits.
