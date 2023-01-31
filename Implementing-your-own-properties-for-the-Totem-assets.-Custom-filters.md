@@ -73,7 +73,7 @@ Color rule example:
 {"description": "Primary Color", "id": "primary_color", "type": "Color", "gene": 2, "start": 0, "length": 24}
 ```
 ## Where to start ?
-It might be confusing to create a custom filter from scrath, so that's why it's recomended to make a copy of one of the [default filters](https://github.com/Totem-gdn/TotemGeneratorUnity/tree/main/Resources/totem-common-files/filters) and make new rules based on the existing ones.
+It might be confusing to create a custom filter from scrath, so that's why it's recomended to make a copy of one of the [default filters](https://github.com/Totem-gdn/TotemGeneratorUnity/tree/main/Resources/totem-common-files/filters) and add new rules based on the existing ones.
 
 ## How to use the custom filter ?
 To use your brand new filter you'll have to do two final steps.
